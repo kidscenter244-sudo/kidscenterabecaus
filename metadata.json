@@ -1,0 +1,6 @@
+{
+  "name": "Kids Center Abecaus",
+  "description": "Interactive Soroban abacus learning platform for counting, mental arithmetic, Little Friend, Big Friend, Family formulas, multiplication, and division.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
